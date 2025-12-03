@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giriş Sayfası</title>
+    <link rel="stylesheet" href="/styles.css">
+    <!-- Soft rounded font for friendlier look -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="page-root">
+        <section class="login-container">
+            <div class="brand">
+                <img src="/logo.png" alt="Logo" class="brand__logo" onerror="this.style.display='none'" />
+                <h1 class="brand__title">Hoşgeldiniz</h1>
+            </div>
+
+            <form class="login-card" action="/login" method="POST" autocomplete="on">
+                <h2 class="login-card__title">Giriş Yap</h2>
+
+                <label class="field">
+                    <span class="field__label">Kullanıcı Adı</span>
+                    <input class="field__input" type="text" name="username" placeholder="Kullanıcı Adı" required>
+                </label>
+
+                <label class="field">
+                    <span class="field__label">Şifre</span>
+                    <input class="field__input" type="password" name="password" placeholder="Şifrenizi girin" required>
+                </label>
+
+                <div class="login-actions">
+                    <button class="btn btn--primary" type="submit">Giriş Yap</button>
+                </div>
+
+                <p class="login-help">Hesabınız yok mu? <a href="#" class="link">Kayıt ol</a></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
